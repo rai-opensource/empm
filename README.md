@@ -38,7 +38,7 @@ bash ./env_setup/env_setup.sh
 ```
 
 ### Data Preparation
-We provide the dataset used in our experiments, you can download them [here](). After downloading and unzipping, place these data files in in `data_custom/ours/data/different_types/DATA_SEQ_NAME`. Use `--exp_config` to select a different experiment data list, e.g. `configs/experiments_sample.yaml`, the default is `configs/experiments.yaml`. You can edit `configs/experiments.yaml` to adpat the data files you downloaded.
+We provide the dataset used in our experiments, you can download them [here](https://drive.google.com/drive/folders/10EOVsKBWY9qg-HEMjGhjU9K7HFQ5Qpyi?usp=sharing). After downloading and unzipping, place these data files in in `data_custom/ours/data/different_types/DATA_SEQ_NAME`. Use `--exp_config` to select a different experiment data list, e.g. `configs/experiments_sample.yaml`, the default is `configs/experiments.yaml`. You can edit `configs/experiments.yaml` to adpat the data files you downloaded.
 
 #### Data Processing
 ```bash
@@ -103,6 +103,8 @@ repository for continued development or project-specific changes.
 ## License
 
 Code authored by the Robotics and AI Institute is licensed under the [RAI Institute Research License](LICENSE.md).
+The dataset released with this project is licensed separately under the
+[RAI Institute Research License for data](LICENSE_DATA.md), which adds use restrictions beyond the code license.
 `third_party/gaussian_splatting/` and the Inria-derived files under `scripts/gs/`
 are governed by the Inria Gaussian-Splatting License, which restricts use to
 non-commercial research and evaluation. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
